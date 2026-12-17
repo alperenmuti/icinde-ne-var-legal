@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · İçinde Ne Var? Katkı Tarayıcı</title>
+<style>
+  :root { --fg:#1a1c1a; --muted:#414844; --bg:#F9FAF6; --accent:#013626; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e2e3df; --muted:#c1c8c2; --bg:#111412; --accent:#a3d2bb; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, system-ui, Segoe UI, Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 4px; }
+  h2 { font-size:19px; margin:28px 0 6px; color:var(--accent); }
+  p, li { color:var(--fg); } .muted { color:var(--muted); } a { color:var(--accent); }
+  hr { border:0; border-top:1px solid #c1c8c2; margin:40px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Gizlilik Politikası</h1>
+<p class="muted">İçinde Ne Var? Katkı Tarayıcı (Android uygulaması, paket com.alperenmuti.icindenevar). Yürürlük: 17 Aralık 2026.</p>
+
+<h2>Özet</h2>
+<p>Uygulamada hesap, reklam ve uygulama içi satın alma yoktur. Etiket fotoğrafları, okunan metin ve tarama geçmişi telefonundan dışarı gönderilmez; geliştirici bunları göremez. Yalnızca uygulamanın kullandığı Google ML Kit kütüphanesi, aşağıda anlatılan teknik tanılama ve kullanım verilerini Google'a gönderebilir.</p>
+
+<h2>Kamera ve fotoğraflar</h2>
+<p>Kamera izni yalnızca etiketin içindekiler bölümünü çekmek için istenir. Galeriden seçim Android'in fotoğraf seçicisiyle yapılır ve yalnızca seçtiğin fotoğrafa erişilir. Çekilen fotoğraf, okunana kadar uygulamanın önbelleğinde geçici olarak tutulur ve bir sonraki çekimde silinir. Fotoğraflar hiçbir sunucuya yüklenmez.</p>
+
+<h2>Metin tanıma cihazda yapılır</h2>
+<p>Etiketteki yazı, uygulamanın içinde gelen Google ML Kit metin tanıma modeliyle telefonda okunur. Okunan metin katkı maddesi listesiyle yine telefonda eşleştirilir. Fotoğraf ve metin bu işlem için internete gönderilmez.</p>
+
+<h2>Tarama geçmişi</h2>
+<p>Ana ekrandaki son 10 tarama (tarih, okunan metin ve bulunan katkıların adları) yalnızca uygulamanın telefondaki özel depolamasında saklanır. Uygulamanın verilerini temizlediğinde ya da uygulamayı kaldırdığında silinir. Android cihaz yedeklemesini açtıysan Android bu veriyi kendi Google hesabındaki yedeğine katabilir; geliştiricinin bu yedeklere erişimi yoktur.</p>
+
+<h2>Google ML Kit'in gönderdiği veriler</h2>
+<p>Google'ın ML Kit veri açıklamasına göre (<a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a>) ML Kit, tanılama ve kullanım analizi amacıyla şu verileri Google'a gönderebilir: cihaz bilgisi (üretici, model, Android sürümü), uygulamanın paket adı ve sürümü, kullanıcıyı ya da cihazı tanımlamaya yönelik olmayan kuruluma özel bir kimlik, performans ölçümleri (ör. işlem süresi), özellik ayarları, girdi ve çıktı boyutu, olay türü ve hata kodları. Bu veriler HTTPS ile şifreli gönderilir ve Google'ın açıklamasına göre üçüncü taraflara aktarılmaz. Fotoğrafın ya da okunan metnin kendisi bu verilere dahil değildir. Bu veriler Google'ın gizlilik politikasına tabidir: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+<h2>İnternet bağlantısı</h2>
+<p>Uygulamanın kendisi internete veri göndermez. İnternet izni, ML Kit kütüphanesinin yukarıdaki tanılama verisi için eklediği izindir. Kaynak bağlantıları (Bakanlık, mevzuat, EFSA vb.) senin tarayıcında açılır.</p>
+
+<h2>Çocuklar</h2>
+<p>Uygulama yetişkinlere yöneliktir ve 13 yaşından küçük çocuklardan bilerek veri toplamaz.</p>
+
+<h2>Bağımsızlık</h2>
+<p>Uygulama bağımsızdır. T.C. Tarım ve Orman Bakanlığı dahil hiçbir resmi kurumla bağlantılı değildir ve hiçbir kurumu temsil etmez. Bilgiler kamuya açık kaynaklardan derlenmiştir. Uygulama tıbbi tavsiye vermez.</p>
+
+<h2>Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse yeni hali bu sayfada yeni yürürlük tarihiyle yayımlanır. Sorular için: <a href="mailto:mutialperen@gmail.com">mutialperen@gmail.com</a></p>
+
+<hr>
+<h2>English summary</h2>
+<p>İçinde Ne Var? has no accounts, ads or in-app purchases. Label photos, recognized text and scan history stay on the device and are never uploaded; text recognition runs on-device with Google ML Kit. As described in Google's ML Kit data disclosure, ML Kit may send diagnostic and usage data (device model and OS version, app package and version, a per-installation identifier not intended to identify a user or device, performance metrics, API configuration, input/output size, event type and error codes) to Google over HTTPS; it does not include the photo or the recognized text. The app is independent and not affiliated with any government agency. Contact: mutialperen@gmail.com</p>
+</main>
+</body>
+</html>
